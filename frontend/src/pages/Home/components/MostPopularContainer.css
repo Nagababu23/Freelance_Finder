@@ -1,0 +1,150 @@
+.most-popular {
+    width: 85%;
+    max-width: 1200px;
+    height: 30em;
+    margin: 4em auto;
+    display: flex;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+    background: #1e293b;
+}
+
+.most-popular:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+}
+
+.most-popular .img {
+    width: 70%;
+    height: 100%;
+    background-position: center;
+    background-size: cover;
+    background-color: #1a1f3a;
+}
+
+.most-popular .content {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2.5em;
+    text-align: left;
+    background: #1e293b;
+}
+
+.most-popular .content .creator {
+    color: #94a3b8;
+    word-break: break-all;
+    font-size: 0.95em;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.most-popular .content .title {
+    word-break: break-all;
+    color: #f1f5f9;
+    font-size: 1.8em;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.3;
+}
+
+.most-popular .content .description {
+    color: #cbd5e1;
+    font-size: 0.95em;
+    line-height: 1.6;
+    padding-right: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.most-popular .content a {
+    align-self: flex-start;
+    width: fit-content;
+    text-align: center;
+    background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+    padding: 0.7em 1.8em;
+    font-size: 1em;
+    border-radius: 8px;
+    color: #0f172a;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(96, 165, 250, 0.3);
+}
+
+.most-popular .content a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 12px rgba(96, 165, 250, 0.4);
+}
+
+@media only screen and (max-width: 1480px) {
+    .most-popular {
+        height: 28em;
+    }
+
+    .most-popular .content .title {
+        font-size: 1.6em;
+    }
+}
+
+@media only screen and (max-width: 1280px) {
+    .most-popular {
+        height: 24em;
+    }
+
+    .most-popular .content .title {
+        font-size: 1.4em;
+    }
+
+    .most-popular .content {
+        padding: 2em;
+    }
+}
+
+@media only screen and (max-width: 980px) {
+    .most-popular {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .most-popular .img {
+        width: 100%;
+        height: 300px;
+    }
+
+    .most-popular .content {
+        width: 100%;
+        padding: 2em;
+    }
+
+    .most-popular .content .title {
+        font-size: 1.4em;
+    }
+}
+
+@media only screen and (max-width: 720px) {
+    .most-popular {
+        height: auto;
+    }
+
+    .most-popular .img {
+        height: 200px;
+    }
+
+    .most-popular .content {
+        padding: 1.5em;
+    }
+
+    .most-popular .content .title {
+        font-size: 1.2em;
+    }
+
+    .most-popular .content .creator {
+        font-size: 0.9em;
+    }
+
+    .most-popular .content .description {
+        font-size: 0.85em;
+    }
+}
